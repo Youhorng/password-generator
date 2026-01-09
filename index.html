@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js" defer></script>
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 id="heading">Generate a <span id="bold-heading">random password</span></h1>
+            <p id="subheading">Never use an insecure password again.</p>
+        </header>
+
+        <main>
+            <button type="button" id="generate-btn" onclick="generatePassword()">Generate Password</button>        
+            <hr> 
+            <section class="result">
+                <p id="password-one" class="password-display" onclick="copyPassword('password-one')">Click above to generate</p>
+                <p id="password-two" class="password-display" onclick="copyPassword('password-two')">Click above to generate</p>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
